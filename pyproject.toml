@@ -1,0 +1,16 @@
+[project]
+name = "llm-powered-apps-with-langchain-langgraph-mcp-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "black>=26.12.0",
+    "grandalf>=0.8",
+    "isort>=9.0.2",
+    "langchain>=1.5.2",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.7",
+    "langgraph>=1.2.25",
+    "python-dotenv>=1.2.4",
+]
